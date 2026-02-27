@@ -1,0 +1,17 @@
+#h1{
+    color: rgb(26, 199, 26);
+}
+#MoneySpent{
+    color: red;
+}
+.buttons{
+    background-color: rgb(26, 199, 26);
+}
+#Money{
+    text-align: right;
+    color: rgb(26, 199, 26);
+}
+#InsufficientMoney{
+    text-align: right;
+    color: red;
+}
